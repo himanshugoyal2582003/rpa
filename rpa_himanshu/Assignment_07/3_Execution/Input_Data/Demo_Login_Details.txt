@@ -1,0 +1,11 @@
+Assignment 07 - Automated Login Simulation
+
+Demo Website:
+https://practicetestautomation.com/practice-test-login/
+
+Stored Credential Values:
+Username: student
+Password: Password123
+
+Input Notes:
+The workflow opens the practice login page in Chrome, enters the stored username and password, clicks the submit button, verifies successful login, and then logs out. In a real UiPath project, the password should be stored as a SecureString or fetched from Windows Credential Manager/Orchestrator Assets instead of being typed as plain text.

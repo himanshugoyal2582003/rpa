@@ -1,0 +1,218 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="seq13" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="seq13_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="seq13" sap:VirtualizedContainerService.HintSize="493.2,1965.6" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:Boolean" Name="isSuccess">
+        <Variable.Default>
+          <Literal x:TypeArguments="x:Boolean" />
+        </Variable.Default>
+      </Variable>
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="486.4,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[&quot;Process Started at: &quot; + Now.ToString(&quot;dd-MM-yyyy HH:mm:ss&quot;)]" />
+    <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="486.4,1148.8" sap2010:WorkflowViewState.IdRef="RetryScope_1" NumberOfRetries="3" RetryInterval="00:00:02">
+      <ui:RetryScope.ActivityBody>
+        <ActivityAction>
+          <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="484.8,551.2" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NApplicationCard AttachMode="ByInstance" DisplayName="UiPath File Format Issue - Comet" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="451.2,491.2" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" ScopeGuid="516fc22d-0b0e-4200-9a2b-126cda5e190b" Version="V2">
+              <uix:NApplicationCard.Body>
+                <ActivityAction x:TypeArguments="x:Object">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="449.6,244.8" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'New Tab'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,184.8" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="516fc22d-0b0e-4200-9a2b-126cda5e190b" Version="V5">
+                      <uix:NClick.Target>
+                        <uix:TargetAnchorable ContentHash="sV2NtUwWZ0eF04Tasd91Rw" DesignTimeRectangle="689, 3, 41, 50" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='UiPath File Format Issue - Comet - Arin' role='pane' /&gt;&lt;ctrl name='New Tab' role='push button' /&gt;" Guid="aad24e72-f5b6-4e44-a71c-2eeaa7a86ab9" InformativeScreenshot="405b0d8801b2a83fc030aa5e104e6fce.jpg" Reference="Ek7wxJSbrkGjMXwfyAPgxA/2MmPSwjyY06tP7VbILtqMg" ScopeSelectorArgument="&lt;wnd app='comet.exe' cls='Chrome_WidgetWin_1' title='UiPath File Format Issue - Comet' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                      </uix:NClick.Target>
+                    </uix:NClick>
+                  </Sequence>
+                </ActivityAction>
+              </uix:NApplicationCard.Body>
+              <uix:NApplicationCard.OCREngine>
+                <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                  <ActivityFunc.Argument>
+                    <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                  </ActivityFunc.Argument>
+                </ActivityFunc>
+              </uix:NApplicationCard.OCREngine>
+              <uix:NApplicationCard.TargetApp>
+                <uix:TargetApp Area="-8, 0, 976, 1028" ContentHash="mzJ-NrJSekKAV8RM9v-bgw" FilePath="C:\Users\Lenovo\AppData\Local\Perplexity\Comet\Application\comet.exe" IconBase64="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" InformativeScreenshot="affb53d8b31e260ac1c9b4077c06edf9.jpg" Reference="Ek7wxJSbrkGjMXwfyAPgxA/3oyHlgjZJ0qnKBsa3x-9hg" Selector="&lt;wnd app='comet.exe' cls='Chrome_WidgetWin_1' title='UiPath File Format Issue - Comet' /&gt;" Version="V2">
+                  <uix:TargetApp.Arguments>
+                    <InArgument x:TypeArguments="x:String" />
+                  </uix:TargetApp.Arguments>
+                  <uix:TargetApp.WorkingDirectory>
+                    <InArgument x:TypeArguments="x:String" />
+                  </uix:TargetApp.WorkingDirectory>
+                </uix:TargetApp>
+              </uix:NApplicationCard.TargetApp>
+            </uix:NApplicationCard>
+          </Sequence>
+        </ActivityAction>
+      </ui:RetryScope.ActivityBody>
+      <ui:RetryScope.Condition>
+        <ActivityFunc x:TypeArguments="x:Boolean">
+          <uix:NCheckState DisplayName="Check App State 'New Tab'" Exists="[isSuccess]" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="460.8,86.4" sap2010:WorkflowViewState.IdRef="NCheckState_2" Version="V5">
+            <uix:NCheckState.IfExists>
+              <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="449.6,89.6" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </Sequence>
+            </uix:NCheckState.IfExists>
+            <uix:NCheckState.IfNotExists>
+              <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="449.6,89.6" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </Sequence>
+            </uix:NCheckState.IfNotExists>
+            <uix:NCheckState.Target>
+              <uix:TargetAnchorable ContentHash="sV2NtUwWZ0eF04Tasd91Rw" DesignTimeRectangle="689, 3, 41, 50" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='UiPath File Format Issue - Comet - Arin' role='pane' /&gt;&lt;ctrl name='New Tab' role='push button' /&gt;" Guid="aad24e72-f5b6-4e44-a71c-2eeaa7a86ab9" InformativeScreenshot="405b0d8801b2a83fc030aa5e104e6fce.jpg" Reference="Ek7wxJSbrkGjMXwfyAPgxA/2MmPSwjyY06tP7VbILtqMg" ScopeSelectorArgument="&lt;wnd app='comet.exe' cls='Chrome_WidgetWin_1' title='UiPath File Format Issue - Comet' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+            </uix:NCheckState.Target>
+          </uix:NCheckState>
+        </ActivityFunc>
+      </ui:RetryScope.Condition>
+    </ui:RetryScope>
+    <If Condition="[isSuccess = False]" sap:VirtualizedContainerService.HintSize="486.4,453.6" sap2010:WorkflowViewState.IdRef="If_1">
+      <If.Then>
+        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="449.6,225.6" sap2010:WorkflowViewState.IdRef="Sequence_9">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,165.6" sap2010:WorkflowViewState.IdRef="LogMessage_2" Message="[&quot;Retry failed after 3 attempts&quot;]" />
+        </Sequence>
+      </If.Then>
+      <If.Else>
+        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="449.6,89.6" sap2010:WorkflowViewState.IdRef="Sequence_10">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </Sequence>
+      </If.Else>
+    </If>
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="486.4,165.6" sap2010:WorkflowViewState.IdRef="LogMessage_3" Message="[&quot;Process Completed at: &quot; + Now.ToString(&quot;dd-MM-yyyy HH:mm:ss&quot;)]" />
+  </Sequence>
+</Activity>

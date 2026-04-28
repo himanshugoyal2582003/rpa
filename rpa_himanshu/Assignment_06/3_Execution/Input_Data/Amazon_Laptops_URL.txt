@@ -1,0 +1,12 @@
+Assignment 06 input according to screenshots:
+
+Browser/Application: Chrome Amazon.in laptops
+URL: https://www.amazon.in/s?k=laptops
+Extraction activity: Extract Table Data
+DataTable variable: variable1
+
+Excel output settings:
+File path: Desktop output workbook
+SheetName: Sheet1
+StartingCell: A1
+DataTable: variable1

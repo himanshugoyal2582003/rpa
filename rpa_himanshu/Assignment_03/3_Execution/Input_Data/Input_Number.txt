@@ -1,0 +1,8 @@
+Assignment 03 input for Multiplication Table automation:
+
+Dialog Title: Multiplication Table
+Input Label: Enter the number for which you want multiplication table
+Input Type: Text Box
+Value entered variable: userNumber
+
+Sample user input: 7

@@ -1,0 +1,8 @@
+Assignment 01 expected output:
+- Notepad opens successfully.
+- The required text is typed into Notepad.
+- The file is saved as FirstAutomation.txt on the Desktop during execution.
+- A copy of the expected output file is stored here as FirstAutomation.txt.
+
+Screenshot reference:
+- Provided images show Use Application/Browser for Notepad, Type Into, Ctrl+S hotkey, and Save click activities.

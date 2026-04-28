@@ -1,0 +1,20 @@
+Assignment 12 - Implement Exception Handling
+
+Activity Used:
+Try Catch
+
+Try Block Activity:
+Read Text File
+
+Input File Path:
+C:\temp\test.txt
+
+Variables:
+filePath: String = C:\temp\test.txt
+fileContent: String
+
+Expected Scenario:
+The workflow tries to open/read a file path that may not exist. If the file is missing or any other file-read error occurs, the exception is handled in the Catch block.
+
+Input Notes:
+The file path is provided through the filePath variable and passed into the Read Text File activity. This creates a controlled error-handling test for the Try Catch workflow.

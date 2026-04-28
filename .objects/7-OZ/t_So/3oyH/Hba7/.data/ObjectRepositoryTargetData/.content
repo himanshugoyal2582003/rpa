@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="W06NLSVQvkyspr2T-7OhAg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="689, 3, 41, 50" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='UiPath File Format Issue - Comet - Arin' role='pane' /&gt;&lt;ctrl name='New Tab' role='push button' /&gt;" Guid="b070999f-ee16-4a76-8c7d-aef96bc1a908" ScopeSelectorArgument="&lt;wnd app='comet.exe' cls='Chrome_WidgetWin_1' title='UiPath File Format Issue - Comet' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="949c0f331488f5c100ee7104168b51f1.jpg" xmlns="">0By_RKd6IiE2smwlvE4fBcA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,29 @@
+Assignment 09 - Read and Filter Emails
+
+Mail Activity:
+Get Outlook Desktop Mail Messages
+
+Mailbox Folder:
+Inbox
+
+Read Settings:
+Only unread messages: True
+Order by date: Newest first
+Limit emails to first: 30
+Mark as read: False
+
+Loop Variable:
+mailList: List<MailMessage>
+currentMailMessage: current email item inside For Each
+
+Filter Condition:
+currentMailMessage.Subject IsNot Nothing AndAlso currentMailMessage.Subject.ToLower.Contains("invoice")
+
+Attachment Saving Rule:
+Activity: Save Email Attachments
+Email message: currentMailMessage
+Filter by filename: .pdf
+Save to folder: C:\Invoices\
+
+Input Notes:
+The workflow reads unread Outlook Inbox messages, loops through the first 30 emails, checks whether the subject contains the keyword invoice, and saves matching PDF attachments to the invoice folder.

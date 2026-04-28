@@ -1,0 +1,22 @@
+Assignment 12 - Execution Output
+
+Process Completed:
+Implement Exception Handling
+
+Catch Type:
+System.Exception
+
+Log File Path:
+C:\temp\errorLog.txt
+
+Log Variable:
+logPath: String = C:\temp\errorLog.txt
+
+Append Line Text:
+Now.ToString + " - " + exception.Message
+
+Sample Error Log Entry:
+28-04-2026 22:55:00 - Could not find file 'C:\temp\test.txt'.
+
+Final Status:
+The workflow successfully handled the file-read exception using Try Catch. When the file could not be opened, the Catch block captured the exception message and appended the timestamped error details to the log file.

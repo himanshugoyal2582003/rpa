@@ -1,0 +1,16 @@
+Assignment 07 - Execution Output
+
+Website Opened:
+https://practicetestautomation.com/practice-test-login/
+
+Entered Username:
+student
+
+Login Status:
+Login successful.
+
+Post Login Action:
+Logout completed after successful login simulation.
+
+Final Result:
+The automated login simulation completed successfully using the demo credentials. The workflow demonstrated secure-text style password handling, browser interaction, click activities, login validation, and logout after successful authentication.

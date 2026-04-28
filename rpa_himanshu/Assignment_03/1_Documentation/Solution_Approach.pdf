@@ -1,0 +1,76 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1019 >>
+stream
+BT
+/F1 18 Tf
+50 790 Td
+(Solution Approach) Tj
+/F1 10 Tf
+0 -26 Td
+(Section 1: Basic Automation Tasks) Tj
+0 -15 Td
+(Assignment 3: Generate Multiplication Tables) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Solution Approach:) Tj
+0 -15 Td
+(This workflow should be built in UiPath Studio using the activities listed in the) Tj
+0 -15 Td
+(assignment. The automation should be tested once with valid input and the result) Tj
+0 -15 Td
+(should be saved in the execution folders.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Steps:) Tj
+0 -15 Td
+(- Use Input Dialog to get the number from the user.) Tj
+0 -15 Td
+(- Convert the input to a numeric value.) Tj
+0 -15 Td
+(- Use a loop from 1 to 10 to build each multiplication line.) Tj
+0 -15 Td
+(- Concatenate the lines into one result string.) Tj
+0 -15 Td
+(- Show the result in a Message Box and write it to a text file.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Output Evidence:) Tj
+0 -15 Td
+(- Add screenshots in 3_Execution/Screenshots.) Tj
+0 -15 Td
+(- Add Flowchart.png in 1_Documentation after creating it.) Tj
+0 -15 Td
+ET
+
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1382
+%%EOF
+

@@ -1,0 +1,182 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 7 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 3273 >>
+stream
+BT
+/F1 16 Tf
+50 790 Td
+(Short Viva Questions with Answers) Tj
+/F1 9 Tf
+0 -24 Td
+(Section 7: Short Viva Questions with Answers) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(1. What is RPA and where is it used?) Tj
+0 -14 Td
+(RPA stands for Robotic Process Automation. It uses software bots to perform repetitive,) Tj
+0 -14 Td
+(rule-based tasks that humans usually do on computers. RPA is used in banking, insurance,) Tj
+0 -14 Td
+(healthcare, HR, finance, customer support, and data entry work where speed, accuracy,) Tj
+0 -14 Td
+(and consistency are important.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(2. What are sequences, flowcharts, and state machines?) Tj
+0 -14 Td
+(A sequence is a simple linear workflow where activities run one after another. A) Tj
+0 -14 Td
+(flowchart is used for processes with decisions and multiple paths. A state machine is) Tj
+0 -14 Td
+(used for complex workflows that move between different states, such as login,) Tj
+0 -14 Td
+(processing, exception, and completion.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(3. What is the difference between attended and unattended bots?) Tj
+0 -14 Td
+(Attended bots work with human users and usually run on a user desktop when triggered) Tj
+0 -14 Td
+(manually. Unattended bots run automatically without human presence, often from) Tj
+0 -14 Td
+(Orchestrator schedules or queues. Attended bots assist users, while unattended bots) Tj
+0 -14 Td
+(handle background, high-volume, repeatable processes independently.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(4. What are selectors in UiPath?) Tj
+0 -14 Td
+(Selectors are XML-based identifiers used by UiPath to find user interface elements on) Tj
+0 -14 Td
+(the screen. They describe properties such as application name, window title, control) Tj
+0 -14 Td
+(type, and element attributes. Reliable selectors help bots click, type, read, and) Tj
+0 -14 Td
+(interact with applications accurately during automation.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(5. What is the purpose of the REFramework?) Tj
+0 -14 Td
+(REFramework, or Robotic Enterprise Framework, is a UiPath template for building reliable) Tj
+0 -14 Td
+(transactional automations. It includes best practices for initialization, transaction) Tj
+0 -14 Td
+(processing, exception handling, retries, logging, and closing applications. It is useful) Tj
+0 -14 Td
+(for scalable processes that handle many queue items or records.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(6. What is an Orchestrator?) Tj
+0 -14 Td
+(UiPath Orchestrator is a web-based platform used to manage robots, processes, queues,) Tj
+0 -14 Td
+(assets, schedules, logs, and credentials. It helps deploy automation projects, monitor) Tj
+0 -14 Td
+(bot performance, trigger jobs, and control unattended robots. Orchestrator is important) Tj
+0 -14 Td
+(for centralized automation management in organizations.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(7. What are variables and arguments?) Tj
+0 -14 Td
+(Variables store temporary data inside a workflow, such as text, numbers, DataTables, or) Tj
+0 -14 Td
+(file paths. Arguments are used to pass data between workflows. Variables are mainly) Tj
+0 -14 Td
+(local to a workflow, while arguments allow input, output, or input-output communication) Tj
+0 -14 Td
+(between separate automation components.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(8. What is the difference between For Each and For Each Row?) Tj
+0 -14 Td
+ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 7 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 1339 >>
+stream
+BT
+/F1 16 Tf
+50 790 Td
+(Short Viva Questions with Answers - continued) Tj
+/F1 9 Tf
+0 -24 Td
+(For Each is a general loop used to iterate through collections such as arrays, lists,) Tj
+0 -14 Td
+(files, or strings. For Each Row is specifically used to loop through rows in a) Tj
+0 -14 Td
+(DataTable. For Each Row is common in Excel automation because each row represents one) Tj
+0 -14 Td
+(record.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(9. How do you handle exceptions in UiPath?) Tj
+0 -14 Td
+(Exceptions in UiPath are handled using Try Catch, Throw, Rethrow, Retry Scope, and) Tj
+0 -14 Td
+(Global Exception Handler. The risky activity is placed inside Try, and errors are) Tj
+0 -14 Td
+(handled inside Catch. Logging the exception message helps debugging, while Finally can) Tj
+0 -14 Td
+(close files or applications safely.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(10. What is the difference between modern and classic activities?) Tj
+0 -14 Td
+(Modern activities are newer UiPath activities designed for easier configuration, better) Tj
+0 -14 Td
+(targeting, and improved UI automation reliability. Classic activities are older and) Tj
+0 -14 Td
+(often require more manual selector handling. Modern activities support features like) Tj
+0 -14 Td
+(unified targets, application cards, and improved automation for browsers and desktop) Tj
+0 -14 Td
+(apps.) Tj
+0 -14 Td
+ET
+
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000003572 00000 n 
+0000003698 00000 n 
+0000005089 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+5159
+%%EOF
+

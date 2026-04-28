@@ -1,0 +1,12 @@
+Assignment 03 expected output according to provided workflow screenshots:
+- Input Dialog asks the user for a number.
+- Value is stored in variable userNumber of type Int32.
+- For Each loop runs through Enumerable.Range(1, 10).
+- Assign activities build the tableResult string.
+- Message Box displays the final multiplication table.
+- The same result is saved as Multiplication_Table_7.txt in Output_Data.
+
+Variables shown in screenshot:
+- counter: Int32
+- userNumber: Int32
+- tableResult: String

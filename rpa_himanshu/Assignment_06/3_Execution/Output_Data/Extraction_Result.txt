@@ -1,0 +1,11 @@
+Amazon data extracted!
+
+Expected output from workflow screenshots:
+- Open https://www.amazon.in/s?k=laptops in Chrome.
+- Extract product table data into DataTable variable1.
+- Write Range Workbook writes variable1 into Sheet1 starting at A1.
+- Message Box displays: Amazon data extracted!
+
+Sample extracted records are saved in:
+- Amazon_Laptops_Extracted_Data.xlsx
+- Amazon_Laptops_Extracted_Data.csv

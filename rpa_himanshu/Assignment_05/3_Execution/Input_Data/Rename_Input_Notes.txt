@@ -1,0 +1,17 @@
+Assignment 05 input/configuration according to screenshots:
+
+sourceFolder: Input_Data\Files_To_Rename
+files: Directory.GetFiles(sourceFolder)
+counter: 1
+
+Variables shown in screenshot:
+- fileExt: String
+- newName: String
+- newFilePath: String
+
+Sample input files:
+- bill_january.pdf
+- customer_receipt.docx
+- payment_note.txt
+- sales_bill.xlsx
+- tax_copy.pdf

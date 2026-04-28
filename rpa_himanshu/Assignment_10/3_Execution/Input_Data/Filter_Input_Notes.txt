@@ -1,0 +1,22 @@
+Assignment 10 - Filter and Analyze Excel Data
+
+Input Workbook:
+C:\Users\himanshu\OneDrive\Desktop\StudentMarks.xlsx
+
+Input Sheet:
+Sheet1
+
+Input DataTable Variable:
+dtStudents
+
+Filter Requirement:
+Read the marks dataset from Excel and keep only records where Marks are greater than 70.
+
+Filter Expression:
+dtStudents.Select("Marks > 70").CopyToDataTable()
+
+Output DataTable Variable:
+dtFiltered
+
+Input Notes:
+The workflow reads student marks from Sheet1 using Read Range with headers enabled. The records are filtered using a DataTable Select expression, and only students with marks above 70 are stored in dtFiltered.

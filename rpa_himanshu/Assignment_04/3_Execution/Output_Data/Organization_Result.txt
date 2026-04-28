@@ -1,0 +1,17 @@
+All files organized successfully!
+
+Expected organized output:
+- PDF\sample_invoice.pdf
+- Images\profile_photo.jpg
+- Documents\notes.docx
+- Documents\report.txt
+
+Workflow logic from screenshots:
+- Assign files = Directory.GetFiles(sourceFolder)
+- For Each currentText in files
+- Assign fileExt from current file extension
+- If/Else If extension is .pdf, use pdfFolder
+- Image extensions go to imagesFolder
+- Other document files go to documentsFolder
+- Move File from currentText to Path.Combine(destFolder, Path.GetFileName(currentText))
+- Message Box displays: All files organized successfully!

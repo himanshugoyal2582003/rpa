@@ -1,0 +1,13 @@
+﻿{
+  "Name": "UiPath File Format Issue - Comet",
+  "Type": "Screen",
+  "Id": "3oyHlgjZJ0qnKBsa3x-9hg",
+  "Reference": "Ek7wxJSbrkGjMXwfyAPgxA/3oyHlgjZJ0qnKBsa3x-9hg",
+  "ParentRef": "Ek7wxJSbrkGjMXwfyAPgxA/t_SoVlerPEaw-6XHKq9-yA",
+  "Created": "2026-04-28T16:09:35.0865558Z",
+  "Updated": "2026-04-28T16:09:35.0865558Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

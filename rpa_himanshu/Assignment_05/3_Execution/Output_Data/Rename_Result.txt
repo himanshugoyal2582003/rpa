@@ -1,0 +1,19 @@
+All files renamed successfully!
+
+Workflow logic from screenshots:
+- Assign files = Directory.GetFiles(sourceFolder)
+- Assign counter = 1
+- For Each currentText in files
+- Assign fileExt = Path.GetExtension(currentText)
+- Assign newName = "Invoice_" & counter.ToString("000") & fileExt
+- Assign newFilePath = Path.Combine(sourceFolder, newName)
+- Move File from currentText to newFilePath
+- Assign counter = counter + 1
+- Message Box displays: All files renamed successfully!
+
+Expected renamed files:
+- Invoice_001.pdf
+- Invoice_002.docx
+- Invoice_003.txt
+- Invoice_004.xlsx
+- Invoice_005.pdf

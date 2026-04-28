@@ -1,0 +1,38 @@
+Assignment 11 - Execution Output
+
+Activity Completed:
+Calculate Employee Bonuses
+
+Bonus Rule Applied:
+salary > 50000
+
+Then Condition:
+bonus = salary * 0.10
+
+Else Condition:
+bonus = 0.0
+
+Output Column Updated:
+CurrentRow("Bonus") = bonus.ToString()
+
+Output Workbook:
+C:\Users\himanshu\OneDrive\Desktop\Employee.xlsx
+
+Output Sheet:
+Sheet1
+
+Starting Cell:
+A1
+
+Sample Output:
+Neha - 45000 - 0
+Rohit - 55000 - 5500
+Karan - 72000 - 7200
+Meena - 50000 - 0
+Arjun - 61000 - 6100
+
+Log Message:
+Bonus calculation complete.
+
+Final Status:
+The workflow successfully calculated employee bonuses, updated the Bonus column in the employee DataTable, wrote the updated data back to Excel, and logged completion.

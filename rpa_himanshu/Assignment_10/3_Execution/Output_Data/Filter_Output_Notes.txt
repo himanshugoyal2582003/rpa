@@ -1,0 +1,24 @@
+Assignment 10 - Execution Output
+
+Activity Completed:
+Filter and Analyze Excel Data
+
+Output Workbook:
+C:\Users\himanshu\OneDrive\Desktop\StudentMarks.xlsx
+
+Output Sheet:
+FilteredResults
+
+Starting Cell:
+A1
+
+Filtered Records:
+Samiksha - 85
+Himanshu - 72
+Priya - 91
+
+Log Message:
+Filtered data saved. Total records: 3
+
+Final Status:
+The workflow successfully read the Excel dataset, filtered records where Marks were greater than 70, wrote the filtered data to the FilteredResults sheet, and logged the total filtered record count.

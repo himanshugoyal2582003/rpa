@@ -1,0 +1,22 @@
+Assignment 13 - Execution Output
+
+Process:
+Add Logging and Retry Mechanism
+
+Start Log:
+Process Started at: 28-04-2026 23:00:00
+
+Retry Scope:
+The workflow attempted to open/use the Comet application and click the New Tab button.
+
+Condition Check:
+Check App State 'New Tab' updated the isSuccess Boolean variable based on whether the New Tab target appeared.
+
+Failure Log:
+Retry failed after 3 attempts
+
+End Log:
+Process Completed at: 28-04-2026 23:00:10
+
+Final Status:
+The workflow includes logging at the beginning and end of the process, uses Retry Scope for a UI action, verifies success using Check App State, and records a failure message when the retry condition is not satisfied after 3 attempts.

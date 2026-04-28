@@ -1,0 +1,6 @@
+{
+  "Name": "Notepad auto",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "seq1.xaml"
+}

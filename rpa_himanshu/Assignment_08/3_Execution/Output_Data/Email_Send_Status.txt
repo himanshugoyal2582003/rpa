@@ -1,0 +1,22 @@
+Assignment 08 - Execution Output
+
+Activity Completed:
+Send an Automated Email
+
+Recipient:
+User-entered email stored in toEmail
+
+Email Subject:
+RPA Test Completed
+
+Attachment Sent:
+StudentData.xlsx
+
+SMTP Activity:
+Forward an email via SMTP with attachments to a recipient
+
+Message Box Output:
+Email sent successfully to: <entered recipient email>
+
+Final Status:
+The email automation completed successfully. The workflow collected the recipient email, assigned the subject and body content, attached the generated Excel report, sent the email using SMTP, and displayed a success confirmation message.

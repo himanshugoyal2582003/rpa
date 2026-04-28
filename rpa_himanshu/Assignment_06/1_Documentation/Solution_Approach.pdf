@@ -1,0 +1,76 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1029 >>
+stream
+BT
+/F1 18 Tf
+50 790 Td
+(Solution Approach) Tj
+/F1 10 Tf
+0 -26 Td
+(Section 3: Web Automation) Tj
+0 -15 Td
+(Assignment 6: Extract Data from a Website) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Solution Approach:) Tj
+0 -15 Td
+(This workflow should be built in UiPath Studio using the activities listed in the) Tj
+0 -15 Td
+(assignment. The automation should be tested once with valid input and the result) Tj
+0 -15 Td
+(should be saved in the execution folders.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Steps:) Tj
+0 -15 Td
+(- Open the selected public e-commerce website using Use Application/Browser.) Tj
+0 -15 Td
+(- Use data scraping or table extraction to capture product names and prices.) Tj
+0 -15 Td
+(- Limit the output to the first five products.) Tj
+0 -15 Td
+(- Store the extracted values in a DataTable.) Tj
+0 -15 Td
+(- Write the DataTable to an Excel file.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Output Evidence:) Tj
+0 -15 Td
+(- Add screenshots in 3_Execution/Screenshots.) Tj
+0 -15 Td
+(- Add Flowchart.png in 1_Documentation after creating it.) Tj
+0 -15 Td
+ET
+
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1392
+%%EOF
+

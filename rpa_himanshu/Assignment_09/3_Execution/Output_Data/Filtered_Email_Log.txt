@@ -1,0 +1,22 @@
+Assignment 09 - Execution Output
+
+Process Completed:
+Read and Filter Emails
+
+Emails Read:
+Unread Outlook Inbox messages, newest first, maximum 30 messages.
+
+Filter Applied:
+Subject contains the keyword invoice.
+
+Attachment Filter:
+Only PDF attachments are saved.
+
+Output Folder:
+C:\Invoices\
+
+Sample Saved Attachment:
+Invoice_1001.pdf
+
+Final Status:
+The workflow successfully checked unread emails from Outlook, filtered emails with invoice in the subject, and saved PDF attachments from matching emails into the invoice folder.

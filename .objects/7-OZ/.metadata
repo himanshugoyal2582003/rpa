@@ -1,0 +1,12 @@
+﻿{
+  "Name": "UiPath File Format Issue - Comet",
+  "Type": "App",
+  "Id": "7-OZUMwRVEiqolt5ETHdNQ",
+  "Reference": "Ek7wxJSbrkGjMXwfyAPgxA/7-OZUMwRVEiqolt5ETHdNQ",
+  "Created": "2026-04-28T16:09:34.8887033Z",
+  "Updated": "2026-04-28T16:09:34.8887033Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,30 @@
+Assignment 11 - Calculate Employee Bonuses
+
+Input Workbook:
+C:\Users\himanshu\OneDrive\Desktop\Employee.xlsx
+
+Input Sheet:
+Sheet1
+
+Input DataTable Variable:
+dtEmployees
+
+Loop Activity:
+For Each Row in Data Table
+
+Row Variable:
+CurrentRow
+
+Variables:
+salary: Double
+bonus: Double
+
+Business Rule:
+If salary is greater than 50000, calculate 10% bonus.
+If salary is 50000 or below, bonus is 0.
+
+Salary Assignment:
+salary = Convert.ToDouble(CurrentRow("Salary").ToString())
+
+Input Notes:
+The workflow reads employee salary data from Sheet1 into dtEmployees. Each row is processed one by one, the Salary value is converted to a Double, and the bonus rule is applied using an If condition.

@@ -1,0 +1,29 @@
+Assignment 08 - Send an Automated Email
+
+Input Dialog:
+Dialog Title: Email
+Input Label: Enter your Email:
+Value Entered Variable: toEmail
+
+Email Variables:
+toEmail: entered by user during execution
+subject: RPA Test Completed
+attachmentPath: C:\Users\himanshu\OneDrive\Desktop\StudentData.xlsx
+
+Email Body:
+Dear Team,
+
+This is an automated email to inform you that the RPA Test has been completed successfully.
+
+Please find the attached Excel report.
+
+Regards,
+RPA Bot
+
+SMTP Details:
+Server: smtp.gmail.com
+Port: 587
+SSL: Enabled
+
+Input Notes:
+The recipient email is taken from the Input Dialog. The subject, body, and attachment path are assigned in variables before the SMTP Send Mail activity runs. The password is used in the workflow configuration and should be handled securely in real projects.

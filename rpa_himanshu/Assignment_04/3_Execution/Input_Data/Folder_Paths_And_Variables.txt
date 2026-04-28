@@ -1,0 +1,18 @@
+Assignment 04 input/configuration according to screenshots:
+
+sourceFolder: Input_Data\Source_Files
+files: Directory.GetFiles(sourceFolder)
+pdfFolder: Output_Data\PDF
+imagesFolder: Output_Data\Images
+documentsFolder: Output_Data\Documents
+
+Variables shown in screenshot:
+- pdfFolder: String
+- imagesFolder: String
+- documentsFolder: String
+
+Sample source files:
+- sample_invoice.pdf
+- profile_photo.jpg
+- notes.docx
+- report.txt
